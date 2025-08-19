@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elegant Dark Image Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="nature">Nature</button>
+    <button data-filter="urban">Urban</button>
+    <button data-filter="Animals">Animals</button>
+    <button data-filter="Flowers">Flowers</button>
+    <button data-filter="Mountains">Mountains</button>
+    <button data-filter="Beaches">Beaches</button>
+    
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery">
+    <img src="nature.jpeg"  data-category="nature">
+    <img src="urban.jpeg"  data-category="urban">
+    <img src="nature2.jpeg"  data-category="nature">
+    <img src="people.jpeg"  data-category="people">
+    <img src="urban2.jpeg"  data-category="urban">
+    <img src="people2.jpeg"  data-category="people">
+    <img src="animal.jpeg"  data-category="Animals">
+    <img src="mountains.jpeg"  data-category="Mountains">
+    <img src="flowers.jpeg"  data-category="Flowers">
+    <img src="beaches.jpeg"  data-category="Beaches">
+    <img src="mountains2.jpeg"  data-category="Mountains">
+    <img src="flowers2.jpeg"  data-category="Flowers">
+    <img src="animal2.jpeg"  data-category="Animals">
+    <img src="beaches2.jpeg"  data-category="Beaches">
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+    <img class="lightbox-img" src="" />
+  </div>
+
+<script src="gallery.js"></script>
+</body>
+</html>
